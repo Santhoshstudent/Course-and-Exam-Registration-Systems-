@@ -1,7 +1,7 @@
 # Course-Reservation-and-Exam-registration-systems
 
-# Reg No: 212224230108
-# Name: JOTHIMANI P
+# Reg No: 212224235002
+# Name: santhosh kumar B
 # Date: 30/11/26
 
 
